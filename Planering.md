@@ -4,4 +4,3 @@ Webbsidan ska vara en hemsida som agerar som nätplattform för en lyxrestaurang
 
 ## **Sidtyper:**
 ### De typer av sidor som ska finnas på hemsidan är startsida, menysida, beställningssida och en sida som beskriver var restaurangen befinner sig.
-
