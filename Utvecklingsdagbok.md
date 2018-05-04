@@ -32,3 +32,20 @@ Lösa problemet antingen själv eller med hjälp och åtgärda det så att min h
 
 ## Vad ska jag göra nästa gång? ##
 Nästa gång ska jag arbeta med de problemen jag hade med min kod och hemsida och lösa dem. Efter det så ska jag jobba med att fortsätta bygga upp min hemsida och förhoppningsvis hinna med att göra klart första delsidan så att den fungerar som den ska.
+
+# 4 Maj - 2018 #
+
+## Vad har jag gjort idag? ##
+Jag har inte hunnit med så mycket idag då jag har haft väldigt mycket errors och buggar. 
+
+## Vad har gått bra idag?
+Inte mycket, har inte löst buggarna utan är tvungen att inte göra som jag tänkt på grund av dem.
+
+## Vad har gått mindre bra idag? ##
+Det som gått mindre bra idag är att jag inte har hunnit med någonting. Jag har inte lyckats arbeta på hemsidan på grund av att jag konstant mötts av errors och felmeddelanden som jag inte har kunnat lösa.
+
+## Hur ska jag göra för att inte återupprepa det? ##
+Tänka om hur jag ska utforma hemsidan och därefter bygga upp den efter det.
+
+## Vad ska jag göra nästa gång? ##
+Nästa gång ska jag börja bygga upp hemsidan från nytt och på så sätt förhoppningsvis lyckas komma längre än jag kommit nu och även få klart minst två delsidor.
