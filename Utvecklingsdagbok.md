@@ -49,3 +49,20 @@ Tänka om hur jag ska utforma hemsidan och därefter bygga upp den efter det.
 
 ## Vad ska jag göra nästa gång? ##
 Nästa gång ska jag börja bygga upp hemsidan från nytt och på så sätt förhoppningsvis lyckas komma längre än jag kommit nu och även få klart minst två delsidor.
+
+
+18 Maj - 2018
+Vad har jag gjort idag?
+Jag har gjort klart majoriteten av min första sida samt så har jag börjat arbeta på mina andra sida. Det går fortare nu att göra sidorna då jag inte stöter på lika många buggar nu.
+
+Vad har gått bra idag?
+Det som har gått bra idag är att jag hann göra kart det mesta på första sidan samt få gjort en riktigt snygg hamburgarmeny. Jag hann också börja arbeta på andra sidan. 
+
+Vad har gått mindre bra idag?
+Det som har gått mindre bra idag är att jag inte hann göra klart den andra sidan. Detta var ett av mina mål för idag. Jag hann inte göra klart menyn och fick på så sätt inte gjort allt jag ville 
+
+Hur ska jag göra för att inte återupprepa det?
+Arbeta snabbare och effektivare nästa lektion och inte fastna för mycket på en bugg utan istället gå vidare för stunden för att maximera effektiviteten av mitt arbete.
+
+Vad ska jag göra nästa gång?
+Nästa gång ska jag göra klart andra sidan och förhoppningsvis bli klar och få en färdig och bra produkt. Om behovet kräver det så ska jag också jobba hemma en del för att kunna hinna med och få min hemsida att bli så bra som möjligt.
