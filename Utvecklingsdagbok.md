@@ -66,3 +66,23 @@ Arbeta snabbare och effektivare nästa lektion och inte fastna för mycket på e
 
 Vad ska jag göra nästa gång?
 Nästa gång ska jag göra klart andra sidan och förhoppningsvis bli klar och få en färdig och bra produkt. Om behovet kräver det så ska jag också jobba hemma en del för att kunna hinna med och få min hemsida att bli så bra som möjligt.
+
+
+
+
+# 25 Maj - 2018 #
+
+## Vad har jag gjort idag? ##
+Jag har gjort klart allting i min design och spelat in videon kring min hemsida.
+
+## Vad har gått bra idag?
+Det som har gått bra är att jag har gjort klart min hemsida utan att den ser eller fungerar dåligt. Jag hann med väldigt mycket på kort tid vilket jag är stolt över.
+
+## Vad har gått mindre bra idag? ##
+Det som har gått mindre bra är att jag inte har hann göra alla dem designdelarna jag skulle ha velat gjort. Jag är lite missnöjd med designen också, men den är inte dålig.
+
+## Hur ska jag göra för att inte återupprepa det? ##
+Bättre planering, jobba mera hemma ifall behovet uppstår.
+
+## Vad ska jag göra nästa gång? ##
+Ingenting, detta var sista dagen.
